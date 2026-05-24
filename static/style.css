@@ -1,0 +1,213 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: #0d1117;
+    color: #e6edf3;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 40px 16px;
+}
+
+.container {
+    width: 100%;
+    max-width: 700px;
+}
+
+h1 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.subtitle {
+    color: #8b949e;
+    font-size: 0.875rem;
+    margin-bottom: 20px;
+}
+
+/* ── Tabs ───────────────────────────────── */
+
+.tabs {
+    display: flex;
+    gap: 4px;
+    margin-bottom: 12px;
+}
+
+.tab {
+    background: #161b22;
+    color: #8b949e;
+    border: 1px solid #30363d;
+    padding: 8px 20px;
+    border-radius: 6px 6px 0 0;
+    cursor: pointer;
+    font-size: 0.85rem;
+}
+
+.tab.active {
+    background: #0d1117;
+    color: #e6edf3;
+    border-bottom-color: #0d1117;
+}
+
+.tab:hover {
+    color: #e6edf3;
+}
+
+/* ── Input Section ─────────────────────── */
+
+.input-section {
+    display: flex;
+    gap: 8px;
+}
+
+.input-section.hidden {
+    display: none;
+}
+
+input[type="text"] {
+    flex: 1;
+    background: #161b22;
+    border: 1px solid #30363d;
+    color: #e6edf3;
+    padding: 10px 14px;
+    border-radius: 6px;
+    font-size: 0.875rem;
+    outline: none;
+}
+
+input[type="text"]:focus {
+    border-color: #58a6ff;
+}
+
+input[type="file"] {
+    flex: 1;
+    background: #161b22;
+    border: 1px solid #30363d;
+    color: #8b949e;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+}
+
+input[type="file"]::file-selector-button {
+    background: #21262d;
+    color: #e6edf3;
+    border: 1px solid #30363d;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-right: 8px;
+    font-size: 0.8rem;
+}
+
+button {
+    background: #238636;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-size: 0.875rem;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+button:hover {
+    background: #2ea043;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* ── Status ─────────────────────────────── */
+
+.status {
+    font-size: 0.8rem;
+    margin-top: 8px;
+    min-height: 1.2em;
+}
+
+.status.error {
+    color: #f85149;
+}
+
+.status.success {
+    color: #3fb950;
+}
+
+.status.loading {
+    color: #8b949e;
+}
+
+/* ── Chat Section ──────────────────────── */
+
+.chat-section {
+    margin-top: 24px;
+    border: 1px solid #30363d;
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.chat-section.hidden {
+    display: none;
+}
+
+.messages {
+    padding: 16px;
+    max-height: 450px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.message {
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-size: 0.875rem;
+    line-height: 1.5;
+    max-width: 85%;
+    word-wrap: break-word;
+    white-space: pre-wrap;
+}
+
+.message.user {
+    background: #1f6feb;
+    align-self: flex-end;
+}
+
+.message.bot {
+    background: #161b22;
+    border: 1px solid #30363d;
+    align-self: flex-start;
+}
+
+.message.bot.loading {
+    color: #8b949e;
+    font-style: italic;
+}
+
+.chat-input {
+    display: flex;
+    gap: 8px;
+    padding: 12px;
+    border-top: 1px solid #30363d;
+    background: #0d1117;
+}
+
+.chat-input input {
+    border-radius: 6px;
+}
+
+.chat-input button {
+    padding: 10px 16px;
+}
